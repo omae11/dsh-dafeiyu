@@ -1,0 +1,5 @@
+# 安装包很大（约 560 MB），作为 GitHub Release 附件发布，不进 Git。
+*.zip
+*.7z
+DSH懒人版-0.3.0内核版安装包/
+DSH-lazy-0.3.0-rc.3.zip
