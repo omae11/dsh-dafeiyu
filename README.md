@@ -6,7 +6,7 @@
 
 ## 下载
 
-- [最新 Release](https://github.com/omae11/dsh-dafeiyu-zibanyong/releases/latest) → 附件 `DSH-lazy-0.3.0-rc.3.zip`（约 560 MB）
+- [最新 Release](https://github.com/omae11/dsh-dafeiyu/releases/latest) → 附件 `DSH-lazy-0.3.0-rc.3.zip`（约 560 MB）
 - 同一 Release 提供 `SHA256SUMS.txt`
 - 仓库里的 [SHA256SUMS.txt](SHA256SUMS.txt) 也是这个安装包的校验值
 
